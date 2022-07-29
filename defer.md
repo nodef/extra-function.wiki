@@ -12,11 +12,11 @@ function defer(x)
 <br>
 
 ```javascript
-const {defer} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var count = 0;
-var fn = defer(() => ++count);
+var fn = xfunction.defer(() => ++count);
 fn();
 fn();
 // `count` incremented after 0s
@@ -34,3 +34,4 @@ fn();
 
 
 [defer]: https://github.com/nodef/extra-function/wiki/defer
+[delay]: https://github.com/nodef/extra-function/wiki/delay

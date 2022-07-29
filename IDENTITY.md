@@ -12,13 +12,13 @@ function IDENTITY(v)
 <br>
 
 ```javascript
-const {IDENTITY} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-IDENTITY(1);
+xfunction.IDENTITY(1);
 // → 1
 
-IDENTITY('a');
+xfunction.IDENTITY('a');
 // → 'a'
 ```
 

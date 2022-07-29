@@ -12,11 +12,11 @@ function restrictOnce(x)
 <br>
 
 ```javascript
-const {restrictOnce} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var count = 0;
-var fn = restrictOnce(x => ++count);
+var fn = xfunction.restrictOnce(x => ++count);
 for (var i=0; i<10; ++i)
   fn(i);
 count;
@@ -37,3 +37,6 @@ count;
 
 
 [restrictOnce]: https://github.com/nodef/extra-function/wiki/restrictOnce
+[restrict]: https://github.com/nodef/extra-function/wiki/restrict
+[restrictBefore]: https://github.com/nodef/extra-function/wiki/restrictBefore
+[restrictAfter]: https://github.com/nodef/extra-function/wiki/restrictAfter

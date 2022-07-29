@@ -12,13 +12,13 @@ function ARGUMENTS(...args)
 <br>
 
 ```javascript
-const {ARGUMENTS} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-ARGUMENTS(1, 2);
+xfunction.ARGUMENTS(1, 2);
 // → [1, 2]
 
-ARGUMENTS('a', 'b');
+xfunction.ARGUMENTS('a', 'b');
 // → ['a', 'b']
 ```
 

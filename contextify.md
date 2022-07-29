@@ -12,7 +12,7 @@ function contextify(x)
 <br>
 
 ```javascript
-const {contextify} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 function count(x, value) {
@@ -22,7 +22,7 @@ function count(x, value) {
   return a;
 }
 
-var fn = contextify(count);
+var fn = xfunction.contextify(count);
 
 fn.call([6, 3, 4, 3], 3);
 // → 2
@@ -33,3 +33,4 @@ fn.call([6, 1, 4, 3], 3);
 
 
 [contextify]: https://github.com/nodef/extra-function/wiki/contextify
+[decontextify]: https://github.com/nodef/extra-function/wiki/decontextify

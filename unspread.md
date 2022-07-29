@@ -10,14 +10,14 @@ function unspread(x)
 ```
 
 ```javascript
-const {unspread} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-var fn = unspread(Math.min);
+var fn = xfunction.unspread(Math.min);
 fn([7, 4, 9]);  // Math.min(7, 4, 9)
 // → 4
 
-var fn = unspread((x, i, I) => x.slice(i, I));
+var fn = xfunction.unspread((x, i, I) => x.slice(i, I));
 fn([[1, 2, 3, 4], 2]);  // [1, 2, 3, 4].slice(2)
 // → [3, 4]
 ```
@@ -32,3 +32,4 @@ fn([[1, 2, 3, 4], 2]);  // [1, 2, 3, 4].slice(2)
 
 
 [unspread]: https://github.com/nodef/extra-function/wiki/unspread
+[spread]: https://github.com/nodef/extra-function/wiki/spread

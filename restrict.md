@@ -14,12 +14,12 @@ function restrict(x, start, end)
 <br>
 
 ```javascript
-const {restrict} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var sum = 0;
 var add = (x: number) => sum += x;
-var fn  = restrict(add, 0, 4);
+var fn  = xfunction.restrict(add, 0, 4);
 for (var i=0; i<10; ++i)
   fn(i);
 sum;  // 0 + 1 + 2 + 3
@@ -28,7 +28,7 @@ sum;  // 0 + 1 + 2 + 3
 
 var sum = 0;
 var add = (x: number) => sum += x;
-var fn  = restrict(add, 4, 8);
+var fn  = xfunction.restrict(add, 4, 8);
 for (var i=0; i<10; ++i)
   fn(i);
 sum;  // 4 + 5 + 6 + 7
@@ -53,3 +53,6 @@ sum;  // 4 + 5 + 6 + 7
 
 
 [restrict]: https://github.com/nodef/extra-function/wiki/restrict
+[restrictOnce]: https://github.com/nodef/extra-function/wiki/restrictOnce
+[restrictBefore]: https://github.com/nodef/extra-function/wiki/restrictBefore
+[restrictAfter]: https://github.com/nodef/extra-function/wiki/restrictAfter

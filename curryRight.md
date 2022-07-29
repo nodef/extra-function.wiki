@@ -11,17 +11,17 @@ function curryRight(x, n)
 ```
 
 ```javascript
-const {curryRight} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var sub = (x: number, y: number) => x - y;
-var fn  = curryRight(sub);
+var fn  = xfunction.curryRight(sub);
 fn(2)(3);  // sub(3, 2)
 // → 1
 
 var array = [1];
 var push2 = (x: number, y: number) => array.push(x, y);
-var fn  = curryRight(push2, 2);
+var fn  = xfunction.curryRight(push2, 2);
 fn(2)(3);  // push2(3, 2)
 array;
 // → [1, 3, 2]
@@ -39,3 +39,4 @@ array;
 
 
 [curryRight]: https://github.com/nodef/extra-function/wiki/curryRight
+[curry]: https://github.com/nodef/extra-function/wiki/curry

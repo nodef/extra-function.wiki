@@ -12,11 +12,11 @@ function throttle(x, t)
 ```
 
 ```javascript
-const {throttle} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var count = 0;
-var fn = throttle(() => ++count, 2500);
+var fn = xfunction.throttle(() => ++count, 2500);
 setTimeout(fn, 0);
 setTimeout(fn, 1000);
 setTimeout(fn, 2000);
@@ -24,7 +24,7 @@ setTimeout(fn, 2000);
 
 
 var count = 0;
-var fn = throttle(() => ++count, 2500);
+var fn = xfunction.throttle(() => ++count, 2500);
 setTimeout(fn, 0);
 setTimeout(fn, 1000);
 setTimeout(fn, 2000);
@@ -47,3 +47,5 @@ setTimeout(fn, 4000);
 
 
 [throttle]: https://github.com/nodef/extra-function/wiki/throttle
+[throttleEarly]: https://github.com/nodef/extra-function/wiki/throttleEarly
+[debounce]: https://github.com/nodef/extra-function/wiki/debounce

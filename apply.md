@@ -14,16 +14,16 @@ function apply(x, ths, args)
 <br>
 
 ```javascript
-const {apply} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var array = [1];
-apply(Array.prototype.push, array, [2, 3, 4]);  // push(2, 3, 4)
+xfunction.apply(Array.prototype.push, array, [2, 3, 4]);  // push(2, 3, 4)
 array;
 // → [1, 2, 3, 4]
 
 var array = [1, 2, 3, 4];
-apply(Array.prototype.splice, array, [1, 2]);  // splice(1, 2)
+xfunction.apply(Array.prototype.splice, array, [1, 2]);  // splice(1, 2)
 array;
 // → [1, 4]
 ```
@@ -38,3 +38,4 @@ array;
 
 
 [apply]: https://github.com/nodef/extra-function/wiki/apply
+[call]: https://github.com/nodef/extra-function/wiki/call

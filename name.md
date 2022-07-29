@@ -10,14 +10,14 @@ function name(x)
 ```
 
 ```javascript
-const {name} = require('extra-function');
+const xfunction = require('extra-function');
 const {delay, debounce} = require('extra-function');
 
 
-name(delay);
+xfunction.name(delay);
 // → 'delay'
 
-name(debounce);
+xfunction.name(debounce);
 // → 'debounce'
 ```
 

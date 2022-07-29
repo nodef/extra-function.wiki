@@ -8,16 +8,16 @@ function negate(x)
 ```
 
 ```javascript
-const {negate} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-var fn = negate(isFinite);
+var fn = xfunction.negate(isFinite);
 fn(Infinity)
 // → true
 fn(1)
 // → false
 
-var fn = negate(isNaN);
+var fn = xfunction.negate(isNaN);
 fn(1);
 // → true
 fn(NaN);

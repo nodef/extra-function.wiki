@@ -14,16 +14,16 @@ function call(x, ths, ...args)
 <br>
 
 ```javascript
-const {call} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var array = [1];
-call(Array.prototype.push, array, 2, 3, 4);  // push(2, 3, 4)
+xfunction.call(Array.prototype.push, array, 2, 3, 4);  // push(2, 3, 4)
 array;
 // → [1, 2, 3, 4]
 
 var array = [1, 2, 3, 4];
-call(Array.prototype.splice, array, 1, 2);  // splice(1, 2)
+xfunction.call(Array.prototype.splice, array, 1, 2);  // splice(1, 2)
 array;
 // → [1, 4]
 ```
@@ -38,3 +38,4 @@ array;
 
 
 [call]: https://github.com/nodef/extra-function/wiki/call
+[apply]: https://github.com/nodef/extra-function/wiki/apply

@@ -10,19 +10,19 @@ function is(v)
 ```
 
 ```javascript
-const {is} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-is(Object.keys);
+xfunction.is(Object.keys);
 // → true
 
-is(() => 0);
+xfunction.is(() => 0);
 // → true
 
-is(async () => 0);
+xfunction.is(async () => 0);
 // → true
 
-is(0);
+xfunction.is(0);
 // → false
 ```
 
@@ -36,3 +36,5 @@ is(0);
 
 
 [is]: https://github.com/nodef/extra-function/wiki/is
+[isAsync]: https://github.com/nodef/extra-function/wiki/isAsync
+[isGenerator]: https://github.com/nodef/extra-function/wiki/isGenerator

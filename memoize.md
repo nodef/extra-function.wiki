@@ -10,7 +10,7 @@ function memoize(x, fr, cache)
 ```
 
 ```javascript
-const {memoize} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var calls = 0;
@@ -25,7 +25,7 @@ function factorial(n: number) {
   return factorialRec(n);
 }
 
-var fn = memoize(factorial);
+var fn = xfunction.memoize(factorial);
 fn(3);
 // → 6
 fn(4);
@@ -53,7 +53,7 @@ function resolver(x: number, y: number) {
   return 4093*y + x;  // a hash
 }
 
-var fn = memoize(hypot, resolver);
+var fn = xfunction.memoize(hypot, resolver);
 fn(3,  4);
 // → 5
 fn(6,  8);

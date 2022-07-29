@@ -10,7 +10,7 @@ function isGenerator(v)
 ```
 
 ```javascript
-const {isGenerator} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 function* naturalNumbers() {
@@ -18,10 +18,10 @@ function* naturalNumbers() {
     yield i;
 }
 
-isGenerator(naturalNumbers);
+xfunction.isGenerator(naturalNumbers);
 // → true
 
-isGenerator(() => 0);
+xfunction.isGenerator(() => 0);
 // → false
 ```
 
@@ -37,3 +37,5 @@ isGenerator(() => 0);
 
 
 [isGenerator]: https://github.com/nodef/extra-function/wiki/isGenerator
+[is]: https://github.com/nodef/extra-function/wiki/is
+[isAsync]: https://github.com/nodef/extra-function/wiki/isAsync

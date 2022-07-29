@@ -14,15 +14,15 @@ function attachRight(x, ...suffix)
 <br>
 
 ```javascript
-const {attachRight} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-var fn = attachRight(Math.min, 100);
+var fn = xfunction.attachRight(Math.min, 100);
 fn(180, 130);  // Math.min(180, 130, 100)
 // → 100
 
 var array = [1];
-var fn = attachRight((...vs) => array.push(...vs), 10, 10);
+var fn = xfunction.attachRight((...vs) => array.push(...vs), 10, 10);
 fn(1, 2, 3);  // array.push(1, 2, 3, 10, 10)
 array;
 // → [1, 1, 2, 3, 10, 10]
@@ -39,3 +39,5 @@ array;
 
 
 [attachRight]: https://github.com/nodef/extra-function/wiki/attachRight
+[attach]: https://github.com/nodef/extra-function/wiki/attach
+[bind]: https://github.com/nodef/extra-function/wiki/bind

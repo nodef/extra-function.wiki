@@ -11,19 +11,19 @@ function COMPARE(a, b)
 ```
 
 ```javascript
-const {COMPARE} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-COMPARE(1, 2);
+xfunction.COMPARE(1, 2);
 // → -1
 
-COMPARE(2, 2);
+xfunction.COMPARE(2, 2);
 // → 0
 
-COMPARE(3, 2);
+xfunction.COMPARE(3, 2);
 // → 1
 
-COMPARE('a', 'b');
+xfunction.COMPARE('a', 'b');
 // → -1
 ```
 

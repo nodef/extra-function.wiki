@@ -11,11 +11,11 @@ function delay(x, t)
 ```
 
 ```javascript
-const {delay} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var count = 0;
-var fn = delay(() => ++count, 500);
+var fn = xfunction.delay(() => ++count, 500);
 setTimeout(fn, 0);
 setTimeout(fn, 1000);
 // `count` incremented after 0.5s
@@ -23,7 +23,7 @@ setTimeout(fn, 1000);
 
 
 var count = 0;
-var fn = delay(() => ++count, 500);
+var fn = xfunction.delay(() => ++count, 500);
 setTimeout(fn, 0);
 setTimeout(fn, 1000);
 setTimeout(fn, 2000);
@@ -45,3 +45,4 @@ setTimeout(fn, 3000);
 
 
 [delay]: https://github.com/nodef/extra-function/wiki/delay
+[defer]: https://github.com/nodef/extra-function/wiki/defer

@@ -13,11 +13,11 @@ function restrictBefore(x, n)
 <br>
 
 ```javascript
-const {restrictBefore} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var count = 0;
-var fn = restrictBefore(x => ++count, 3);
+var fn = xfunction.restrictBefore(x => ++count, 3);
 for (var i=0; i<10; ++i)
   fn(i);
 count;
@@ -35,3 +35,6 @@ count;
 
 
 [restrictBefore]: https://github.com/nodef/extra-function/wiki/restrictBefore
+[restrict]: https://github.com/nodef/extra-function/wiki/restrict
+[restrictOnce]: https://github.com/nodef/extra-function/wiki/restrictOnce
+[restrictAfter]: https://github.com/nodef/extra-function/wiki/restrictAfter

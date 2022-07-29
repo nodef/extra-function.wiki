@@ -10,13 +10,13 @@ function isAsync(v)
 ```
 
 ```javascript
-const {isAsync} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-isAsync(async () => 0);
+xfunction.isAsync(async () => 0);
 // → true
 
-isAsync(() => 0);
+xfunction.isAsync(() => 0);
 // → false
 ```
 
@@ -34,3 +34,5 @@ isAsync(() => 0);
 
 
 [isAsync]: https://github.com/nodef/extra-function/wiki/isAsync
+[is]: https://github.com/nodef/extra-function/wiki/is
+[isGenerator]: https://github.com/nodef/extra-function/wiki/isGenerator

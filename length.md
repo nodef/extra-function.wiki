@@ -10,13 +10,13 @@ function length(x)
 ```
 
 ```javascript
-const {length} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-length(() => 0);
+xfunction.length(() => 0);
 // → 0
 
-length((x, y) => 0);
+xfunction.length((x, y) => 0);
 // → 2
 ```
 

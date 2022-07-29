@@ -13,11 +13,11 @@ function debounceEarly(x, t, T)
 ```
 
 ```javascript
-const {debounceEarly} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var count = 0;
-var fn = debounceEarly(() => ++count, 1500);
+var fn = xfunction.debounceEarly(() => ++count, 1500);
 setTimeout(fn, 0);
 setTimeout(fn, 1000);
 setTimeout(fn, 2000);
@@ -28,7 +28,7 @@ setTimeout(fn, 5000);
 
 
 var count = 0;
-var fn = debounceEarly(() => ++count, 1500);
+var fn = xfunction.debounceEarly(() => ++count, 1500);
 setTimeout(fn, 0);
 setTimeout(fn, 500);
 setTimeout(fn, 1000);
@@ -42,7 +42,7 @@ setTimeout(fn, 5000);
 
 
 var count = 0;
-var fn = debounceEarly(() => ++count, 1500, 3500);
+var fn = xfunction.debounceEarly(() => ++count, 1500, 3500);
 setTimeout(fn, 0);
 setTimeout(fn, 1000);
 setTimeout(fn, 2000);
@@ -68,3 +68,5 @@ setTimeout(fn, 6000);
 
 
 [debounceEarly]: https://github.com/nodef/extra-function/wiki/debounceEarly
+[debounce]: https://github.com/nodef/extra-function/wiki/debounce
+[throttle]: https://github.com/nodef/extra-function/wiki/throttle

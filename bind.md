@@ -12,17 +12,17 @@ function bind(x, ths, ...prefix)
 ```
 
 ```javascript
-const {bind} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var array  = [1];
-var fn = bind(Array.prototype.push, array);
+var fn = xfunction.bind(Array.prototype.push, array);
 fn(2, 3, 4);  // push(2, 3, 4)
 array;
 // → [1, 2, 3, 4]
 
 var array  = [1, 2, 3, 4];
-var fn = bind(Array.prototype.splice, array, 1);
+var fn = xfunction.bind(Array.prototype.splice, array, 1);
 fn(2);  // splice(1, 2)
 array;
 // → [1, 4]
@@ -39,3 +39,4 @@ array;
 
 
 [bind]: https://github.com/nodef/extra-function/wiki/bind
+[attach]: https://github.com/nodef/extra-function/wiki/attach

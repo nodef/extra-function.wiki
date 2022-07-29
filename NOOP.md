@@ -12,13 +12,13 @@ function NOOP(...args)
 <br>
 
 ```javascript
-const {NOOP} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-NOOP(1, 2);
+xfunction.NOOP(1, 2);
 // → undefined
 
-NOOP('a', 'b');
+xfunction.NOOP('a', 'b');
 // → undefined
 ```
 

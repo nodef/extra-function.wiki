@@ -11,15 +11,15 @@ function curry(x, n)
 ```
 
 ```javascript
-const {curry} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 var sub = (x: number, y: number) => x - y;
-var fn  = curry(sub);
+var fn  = xfunction.curry(sub);
 fn(2)(3);  // sub(2, 3)
 // → -1
 
-var fn  = curry(Math.min, 3);
+var fn  = xfunction.curry(Math.min, 3);
 fn(5)(8)(3);  // Math.min(5, 8, 3)
 // → 3
 ```
@@ -36,3 +36,4 @@ fn(5)(8)(3);  // Math.min(5, 8, 3)
 
 
 [curry]: https://github.com/nodef/extra-function/wiki/curry
+[curryRight]: https://github.com/nodef/extra-function/wiki/curryRight

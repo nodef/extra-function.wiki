@@ -10,14 +10,14 @@ function composeRight(...xs)
 ```
 
 ```javascript
-const {composeRight} = require('extra-function');
+const xfunction = require('extra-function');
 
 
-var fn = composeRight(Math.abs, Math.sqrt);
+var fn = xfunction.composeRight(Math.abs, Math.sqrt);
 fn(-64);  // Math.sqrt(Math.abs(-64))
 // → 8
 
-var fn = composeRight(Math.min, Math.sqrt);
+var fn = xfunction.composeRight(Math.min, Math.sqrt);
 fn(22, 9);  // Math.sqrt(Math.min(22, 9))
 // → 3
 ```
@@ -36,3 +36,4 @@ fn(22, 9);  // Math.sqrt(Math.min(22, 9))
 
 
 [composeRight]: https://github.com/nodef/extra-function/wiki/composeRight
+[compose]: https://github.com/nodef/extra-function/wiki/compose

@@ -10,7 +10,7 @@ function spread(x)
 ```
 
 ```javascript
-const {spread} = require('extra-function');
+const xfunction = require('extra-function');
 
 
 function sum(x: number[]) {
@@ -20,7 +20,7 @@ function sum(x: number[]) {
   return a;
 }
 
-var fn = spread(sum);
+var fn = xfunction.spread(sum);
 fn(1, 2, 3);  // sum([1, 2, 3])
 // → 6
 
@@ -31,7 +31,7 @@ function concat(x: number[]) {
   return array.concat(x);
 }
 
-var fn = spread(concat);
+var fn = xfunction.spread(concat);
 fn(2, 3, 4);  // concat([2, 3, 4])
 // → [1, 2, 3, 4]
 ```
@@ -46,3 +46,4 @@ fn(2, 3, 4);  // concat([2, 3, 4])
 
 
 [spread]: https://github.com/nodef/extra-function/wiki/spread
+[unspread]: https://github.com/nodef/extra-function/wiki/unspread
